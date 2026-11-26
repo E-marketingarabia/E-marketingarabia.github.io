@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Reem+Kufi:wght@600;700&display=swap');
+:root { --bg:#F1F3EF; --ink:#0F2A24; --muted:#5E6E68; --line:#DCE1DB; --green:#0B6E4F; --brass:#B5872A; }
+@media (prefers-color-scheme: dark) { :root { --bg:#0D1328; --ink:#ECEFF7; --muted:#9AA3BF; --line:#1E2746; --green:#D7B46A; --brass:#D7B46A; } }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.8 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 22px 64px; }
+header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.brand { font-family: 'Reem Kufi', serif; font-size: 26px; color: var(--green); text-decoration: none; }
+nav a { color: var(--muted); margin-inline-start: 14px; font-size: 15px; }
+h1 { font-family: 'Reem Kufi', serif; font-size: 34px; line-height: 1.3; margin: 0 0 4px; }
+h2 { font-size: 19px; margin: 30px 0 6px; padding-inline-start: 12px; border-inline-start: 3px solid var(--brass); }
+.meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+a { color: var(--green); }
+ul { padding-inline-start: 22px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
+section[lang="en"] h1 { font-family: 'IBM Plex Sans Arabic', system-ui, sans-serif; font-weight: 600; }
+a:focus-visible { outline: 2px solid var(--brass); outline-offset: 2px; }
